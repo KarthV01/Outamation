@@ -1,0 +1,7 @@
+[
+  {
+    "image": "data/eval/ocr_samples/scanned_addendum.png",
+    "source_page": 6,
+    "ground_truth": "OCCUPANCY AND PREPAYMENT ADDENDUM\n\nBorrower Jordan Avery agrees to occupy 1428 Willow Creek Drive, Austin, Texas 78701 as a primary residence within 60 days after closing on March 14, 2025.\n\nThis 30-year fixed-rate loan in the principal amount of $425,000 may be prepaid in whole or in part at any time without a prepayment penalty.\n\nThe note rate is 6.375 percent. The lender is Summit National Mortgage, LLC. Loan number SNM-2025-44107."
+  }
+]

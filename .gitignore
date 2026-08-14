@@ -1,0 +1,48 @@
+# Environment and secrets
+.env
+.env.local
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Model / cache downloads
+.cache/
+.paddlex/
+.paddleocr/
+*.pdparams
+*.pdopt
+*.pdmodel
+
+# Pipeline outputs (keep folder placeholders)
+data/output/**
+!data/output/.gitkeep
+data/eval/ocr_samples/**
+!data/eval/ocr_samples/.gitkeep
+
+# Indexes and embeddings
+*.faiss
+*.index
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

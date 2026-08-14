@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the principal loan amount?",
+    "expected_answer": "$425,000",
+    "expected_page": 1
+  },
+  {
+    "question": "What is the interest rate?",
+    "expected_answer": "6.375%",
+    "expected_page": 1
+  },
+  {
+    "question": "Who is the borrower?",
+    "expected_answer": "Jordan Avery",
+    "expected_page": 2
+  },
+  {
+    "question": "What is the property address?",
+    "expected_answer": "1428 Willow Creek Drive, Austin, Texas 78701",
+    "expected_page": 2
+  },
+  {
+    "question": "Who is the lender?",
+    "expected_answer": "Summit National Mortgage, LLC",
+    "expected_page": 1
+  },
+  {
+    "question": "What is the loan term?",
+    "expected_answer": "30 years",
+    "expected_page": 1
+  },
+  {
+    "question": "What is the closing date?",
+    "expected_answer": "March 14, 2025",
+    "expected_page": 1
+  },
+  {
+    "question": "Is there a prepayment penalty?",
+    "expected_answer": "No",
+    "expected_page": 4
+  }
+]
